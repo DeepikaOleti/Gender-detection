@@ -31,12 +31,6 @@ The model was selected on validation accuracy.
 Python, TensorFlow/Keras, scikit-learn, OpenCV, pandas, NumPy,
 Matplotlib, Seaborn
 
-## How to Run
-1. Place `PRAICP-1001-GenderDetc.zip` next to the notebook.
-2. Open `PRAICP-1001-GenderDetc.ipynb` in Jupyter.
-3. Run all cells. Internet is needed to install packages and download
-   the MobileNetV2 weights.
-
 ## Limitations
 - The two deep learning models perform very similarly.
 - Results come from a single data split.
